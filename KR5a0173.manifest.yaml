@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR5a0173/v1
+canonical_location: https://kanripo.org/bkk/KR5a0173/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 三茅真君加封事典
+  identifiers:
+    alt_id:
+    - DZ0172
+  date: '2015-08-28 23:39:47.187170'
+  source:
+    repository: kanripo
+    path: KR5a0173
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0173_000.yaml, hash: 'sha256:0fb0ec8b48d8f3b70612ae854f0c6feccd1c8928522a3776a5b51141afe6917e'}
+  - {seq: 1, filename: KR5a0173_001.yaml, hash: 'sha256:b6f17d4e13299789bf44b5bae2184df76028352f41dea0b7ddbd9c434be7a847'}
+  - {seq: 2, filename: KR5a0173_002.yaml, hash: 'sha256:7003bbc0c11519d0d2f23695198d1a23e2727fc45c8b34ddc6a3eeccde518e99'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0173_000.markers.yaml, hash: 'sha256:9565e1e4b1461e53de9c6ca8e495763203906d27b3101ff6bc4f523847f9fbed'}
+  - {seq: 1, role: markers, filename: assets/KR5a0173_001.markers.yaml, hash: 'sha256:43d755617367e190822763f7d989b8c41dc47feb970628c2af30523c84e74710'}
+  - {seq: 2, role: markers, filename: assets/KR5a0173_002.markers.yaml, hash: 'sha256:a70364433d984a98795f8dacafaad348ec17c9a66d69d996c12dc7d3b3a8f0e4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0173_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 423
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0173_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 5497
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0173_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 3365
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:35b06326cb9df4d2b9e08a2825d21fc0acea97a4d1f5c4458a9c79b183a137c0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

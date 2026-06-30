@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR5a0173/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0173/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 三茅真君加封事典
+  date: '2015-08-28 23:39:47.187170'
+  source:
+    repository: kanripo
+    path: KR5a0173
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0173_000-ZTDZ.yaml, hash: 'sha256:343203d856857e64b85f112f82fa2b8f4347ef3250315f50d187c669b2f4e2f7'}
+  - {seq: 1, filename: KR5a0173_001-ZTDZ.yaml, hash: 'sha256:932ee28c63ae7e6cb20f74ec58f077cd27a1d086ea24d010449981d66c0d2e97'}
+  - {seq: 2, filename: KR5a0173_002-ZTDZ.yaml, hash: 'sha256:0b0d26097946f6990684667e775ea21a58d4a0f3c71efe037075884534b59cdd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0173_000-ZTDZ.markers.yaml, hash: 'sha256:735da5d19c89d7e965f93f655d043fdb0a4f5cd422f22b47b768082cade1fc19'}
+  - {seq: 1, role: markers, filename: assets/KR5a0173_001-ZTDZ.markers.yaml, hash: 'sha256:2bef356e0bd4427109da2268ba74f7eb373a9f573296e556b5add34cf024e6d7'}
+  - {seq: 2, role: markers, filename: assets/KR5a0173_002-ZTDZ.markers.yaml, hash: 'sha256:2c0b55523b2a5878642182b2c0e38f7ca3da24d12506986fdf55678e980b285f'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0173_SJB_000-030332b
+    span:
+    - body
+    - 0
+    - 423
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR5a0173_SJB_001-030333a
+    span:
+    - body
+    - 0
+    - 5497
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0173_SJB_002-030339c
+    span:
+    - body
+    - 0
+    - 3365
+  label: juan 002
+  type: section
+  level: 1
+hash: sha256:1267cd095677fb5d75e89e3c5d16608ba5d877dd14609533b96af756c85091c4
