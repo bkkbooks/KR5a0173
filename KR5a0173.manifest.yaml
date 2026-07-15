@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR5a0173/v1
 canonical_location: https://kanripo.org/bkk/KR5a0173/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 三茅真君加封事典
   identifiers:
@@ -32,13 +32,13 @@ editions:
 - short: SJB
 assets:
   parts:
-  - {seq: 0, filename: KR5a0173_000.yaml, hash: 'sha256:33dbb85bb49543357ebb8660426f36dc7347da52b7e9415e3292d5b8bd63efad'}
-  - {seq: 1, filename: KR5a0173_001.yaml, hash: 'sha256:372516f5a18bc652d6fb49f7467d4197ffcd708f435fc293ffd097ec90cc00dd'}
-  - {seq: 2, filename: KR5a0173_002.yaml, hash: 'sha256:0f75bc59b0973ff4c65cc7517adf5495c96344c4da4aad3e82b2be64adf20886'}
+  - {seq: 0, filename: KR5a0173_000.yaml, hash: 'sha256:4145c0ba7f2506898aa1f9a76e5372506d9844c503cd416b025e16a085bd7929'}
+  - {seq: 1, filename: KR5a0173_001.yaml, hash: 'sha256:ea5d3244628e24bef44c8a37eb74b1c09289cfe794e5f7dd7d0083111df37bb3'}
+  - {seq: 2, filename: KR5a0173_002.yaml, hash: 'sha256:23dced0bae59a7321db7591aa732aa99c5752bc3a4350ad17fb63937954172de'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5a0173_000.markers.yaml, hash: 'sha256:a6360305fdd92d46306ccc80bfe83d5f520c4225669ab054e5671f7433d5e0b5'}
-  - {seq: 1, role: markers, filename: assets/KR5a0173_001.markers.yaml, hash: 'sha256:15ab881a7e0c75726f78bb998f88dfff7635b4958784dd16cc09979a4d1f6fdb'}
-  - {seq: 2, role: markers, filename: assets/KR5a0173_002.markers.yaml, hash: 'sha256:fb3f953de8cebbc4c60d979887c59d657be49d16eb33c972787c8efb2facf084'}
+  - {seq: 0, role: markers, filename: assets/KR5a0173_000.markers.yaml, hash: 'sha256:c69e7ef682a39a920f761fac17d1a9228366decb14c0479c57e7ffea289c0c83'}
+  - {seq: 1, role: markers, filename: assets/KR5a0173_001.markers.yaml, hash: 'sha256:b4be9f940cc5528209ed8d69fed77596e2aa26b3645e3108b24694db66037058'}
+  - {seq: 2, role: markers, filename: assets/KR5a0173_002.markers.yaml, hash: 'sha256:a5f283798bbdfdf8cfb55a0bb25fba976c065351f154517d1e490ae7736682a2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -70,4 +70,7 @@ table_of_contents:
   label: juan 002
   type: section
   level: 1
-hash: sha256:5edf8c8a85845d11d870bc553f8876dd81aa2fef8092d94729ccf421861a7177
+hash: sha256:987f5b163ca4a3038e2a0f4eecb98e792e408023fad0ea3ceeec679c4cca0abd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
